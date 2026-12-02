@@ -1,0 +1,11 @@
+# Dependencies for Boston-Housing-Price-Prediction.ipynb
+# Install with: pip install -r requirements.txt
+numpy
+pandas
+scikit-learn
+lightgbm
+scipy
+matplotlib
+seaborn
+joblib
+jupyter
